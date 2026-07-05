@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# preview / scratch artifacts
+_preview*
+*.zip
+
+# node (未使用だが将来のため)
+node_modules/
